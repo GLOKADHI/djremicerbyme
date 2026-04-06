@@ -1,0 +1,7 @@
+{
+  "name": "Pulse AI: Smart DJ Remixer",
+  "description": "An AI-powered DJ station that analyzes and remixes YouTube videos and MP3 uploads using Gemini and Lyria.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
